@@ -7,4 +7,5 @@
 # Allow limited configuration filesZZ
 !configuration.yaml
 !groups.yaml
+!.github/
 !.github/copilot-instructions.md
